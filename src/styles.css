@@ -118,6 +118,7 @@ a:hover > .nav-avatar,
 .nav-link.active { color: var(--accent); background: var(--accent-soft); }
 
 .nav-sandbox { margin-left: 8px; }
+.nav-sandbox.active .nav-avatar { box-shadow: 0 0 0 2px var(--accent); }
 
 /* ---------------- Page layout ---------------- */
 .page {

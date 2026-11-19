@@ -4,88 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Ivana Lau — Computer Science student at Texas A&M University with a minor in Cybersecurity.">
-    <title>Ivana Lau | Home</title>
+    <title>Ivana Lau</title>
+    <link rel="icon" href="images/web/snail-avatar.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation bar -->
-    <nav class="navbar" aria-label="Main">
-        <div class="navbar-left">
-            <a href="index.html" class="brand" title="Home">
-                <span class="nav-avatar"><img src="images/web/avatar.jpg" alt=""></span>
-                <span class="brand-name">Ivana Lau</span>
-            </a>
-        </div>
-        <div class="navbar-right">
-            <a href="portfolio.html" class="nav-link">Portfolio</a>
-            <a href="qualifications.html" class="nav-link">Qualifications</a>
-            <a href="activities.html" class="nav-link">Activities</a>
-            <a href="sandbox.html" class="nav-sandbox" title="Snail Dash (AI page)">
-                <span class="nav-avatar"><img src="images/web/snail-avatar.jpg" alt="Snail Dash"></span>
-            </a>
-        </div>
-    </nav>
-
-    <main class="page">
-        <!-- Intro -->
-        <section class="hero">
-            <div>
-                <p class="eyebrow">Computer Science · Texas A&amp;M University</p>
-                <h1>Hi, I'm <span class="highlight">Ivana Lau</span>.</h1>
-                <p class="lead">
-                    I'm a junior Computer Science student at Texas A&amp;M University with a passion for
-                    Cybersecurity, which is also my minor. This site showcases my projects, skills, and
-                    the activities I care about.
-                </p>
-                <div class="btn-row">
-                    <a class="btn btn-primary" href="portfolio.html">View my projects</a>
-                    <a class="btn" href="qualifications.html">Resume &amp; skills</a>
-                </div>
-            </div>
-            <img class="hero-photo" src="images/web/portrait.jpg" alt="Portrait of Ivana Lau" width="1200" height="1600">
-        </section>
-
-        <!-- More about me -->
-        <section class="section split">
-            <div class="card">
-                <p class="eyebrow">About me</p>
-                <h2>I like helping people learn</h2>
-                <p>
-                    I enjoy helping people, and that ties deeply into why I chose Computer Science: it uses
-                    technology to help people accomplish a variety of tasks and make their lives easier and better.
-                </p>
-                <ul class="highlights">
-                    <li>
-                        <strong>Undergraduate Teaching Assistant · CSCE 120</strong>
-                        <span>Helping students learn C++ program design, problem solving, and fundamental computational thinking in a class that can feel confusing at first.</span>
-                    </li>
-                    <li>
-                        <strong>Math Grader · MATH 251</strong>
-                        <span>Giving constructive feedback on multivariable calculus quizzes and exams so students understand their mistakes.</span>
-                    </li>
-                </ul>
-            </div>
-            <img class="split-photo" src="images/web/ta-group.jpg" alt="Ivana with fellow students in a classroom" width="1400" height="1050" loading="lazy">
-        </section>
-    </main>
-
-    <!-- Contact -->
-    <footer class="site-footer">
-        <div class="footer-inner">
-            <div>
-                <h2>Connect with me</h2>
-                <p class="footer-blurb">I'm always happy to chat about software, security, or teaching.</p>
-            </div>
-            <ul class="contact-links">
-                <li><a class="btn btn-sm btn-primary" href="mailto:ivanalau@tamu.edu">ivanalau@tamu.edu</a></li>
-                <li><a class="btn btn-sm" href="https://www.linkedin.com/in/ivanalau/">LinkedIn</a></li>
-                <li><a class="btn btn-sm" href="https://github.com/SnailyIvana">GitHub</a></li>
-            </ul>
-        </div>
-        <p class="copyright">© 2026 Ivana Lau</p>
-    </footer>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
