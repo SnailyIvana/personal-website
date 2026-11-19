@@ -11,9 +11,9 @@
 <body style="margin:0; padding:0; min-height:100vh; background:#FBF7F2; font-family:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; display:flex; flex-direction:column; align-items:center; color:#33403A;">
     <!-- Navigation bar at the top -->
 
-  <nav style="position:sticky; top:0; z-index:20; width:100%; box-sizing:border-box; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding:12px max(24px, calc((100% - 1120px) / 2)); background:rgba(251,247,242,0.92); border-bottom:1px solid #EADDD0;">
+  <nav style="position:sticky; top:0; z-index:20; width:100%; box-sizing:border-box; line-height:1.65; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding:12px max(24px, calc((100% - 1120px) / 2)); background:rgba(251,247,242,0.92); border-bottom:1px solid #EADDD0;">
     <a href="index.html" title="Home" style="display:flex; align-items:center; gap:12px; color:#2A2623; text-decoration:none; font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:1.15rem;">
-      <span style="width:42px; height:42px; border-radius:50%; overflow:hidden; display:block; flex-shrink:0; border:2px solid #ffffff; box-shadow:0 0 0 1px #EADDD0;"><img src="images/web/avatar.jpg" alt="" style="width:100%; height:100%; object-fit:cover; display:block;"></span>
+      <span style="box-sizing:border-box; width:42px; height:42px; border-radius:50%; overflow:hidden; display:block; flex-shrink:0; border:2px solid #ffffff; box-shadow:0 0 0 1px #EADDD0;"><img src="images/web/avatar.jpg" alt="" style="width:100%; height:100%; object-fit:cover; display:block;"></span>
       Ivana Lau
     </a>
     <div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px;">
@@ -21,7 +21,7 @@
       <a href="qualifications.html" style="display:inline-block; padding:8px 14px; border-radius:999px; font-size:0.95rem; font-weight:500; color:#6E645C; text-decoration:none; white-space:nowrap;">Qualifications</a>
       <a href="activities.html" style="display:inline-block; padding:8px 14px; border-radius:999px; font-size:0.95rem; font-weight:500; color:#6E645C; text-decoration:none; white-space:nowrap;">Activities</a>
       <a href="sandbox.html" title="Snail Dash (AI page)" aria-current="page" style="margin-left:8px;">
-        <span style="width:42px; height:42px; border-radius:50%; overflow:hidden; display:block; flex-shrink:0; border:2px solid #ffffff; box-shadow:0 0 0 2px #B4583A;"><img src="images/web/snail-avatar.jpg" alt="Snail Dash" style="width:100%; height:100%; object-fit:cover; display:block;"></span>
+        <span style="box-sizing:border-box; width:42px; height:42px; border-radius:50%; overflow:hidden; display:block; flex-shrink:0; border:2px solid #ffffff; box-shadow:0 0 0 2px #B4583A;"><img src="images/web/snail-avatar.jpg" alt="Snail Dash" style="width:100%; height:100%; object-fit:cover; display:block;"></span>
       </a>
     </div>
   </nav>
@@ -51,27 +51,6 @@
     <p style="margin:16px 0 0 0; font-size:0.9rem; color:#5c6b62; text-align:center;">
       Press <strong>Space</strong> or <strong>&uarr;</strong> to jump &nbsp;•&nbsp; click the game or press any key to restart after a crash
     </p>
-
-    <h2 style="margin-top:44px; margin-bottom:8px; font-size:1.1rem; color:#4d5a52; font-weight:bold;">Prompt log</h2>
-    <p style="margin:0 0 8px 0; font-size:0.85rem; color:#6b776e;">Every prompt used to build this page, in order:</p>
-    <textarea readonly style="width:100%; max-width:100%; height:140px; box-sizing:border-box; padding:12px; font-family:'Courier New', monospace; font-size:0.85rem; line-height:1.5; color:#33403A; background:#ffffff; border:2px solid #bcd6b3; border-radius:10px; resize:vertical;">
-1. I want to make a google dinosaur game for my website, but I want my version to be with a snail instead of a dinosaur. This page should be in HTML. Styling for this page should be done in inline CSS. Also include a HTML textbox at the bottom of the page that includes all the prompts I asked in order to make this page.
-
-2. When the snail reaches the first rock, it just runs through the rock instead of dying since it hit the rock
-
-3. Add a navigation bar at the top. On the top left hand corner, add a profile picture type circle and put a toggle next to it. On the top right hand corner, add 3 rounded boxes that are Profile, Qualifications, and Activities, from right to left. Then next to the Activites rounded box, add another circle profile picture type circle
-
-4. Switch the order of the navigation bar items on the top right hand corner. It should be, from left to right, Portfolio, Qualifications, Activities then the snail circle profile picture
-
-5. Take the nav bar code from this file attached and adjsut it to the code from the other html pages. don't edit the HTML file, just write otu suggested edits here
-
-6. This genai.html file is supposed to have in line css
-
-7. I changed the color arrangement for the nav bar. Take the changes from the style1.css file and show my what changes should be made for the genai.html file (reminder, it uses inline css)
-
-8. Generate a chibli impage of a snail sitting on top of a keyboard with a computer in the background as the profile picture link to this AI page
-</textarea>
-
   </div>
 
 <script>

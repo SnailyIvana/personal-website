@@ -1,5 +1,5 @@
 /* ==========================================================
-   STYLE 1 — "Warm": top navigation bar, cream + terracotta
+   Ivana Lau — site styles (cream + terracotta)
    ========================================================== */
 
 :root {
@@ -118,38 +118,6 @@ a:hover > .nav-avatar,
 .nav-link.active { color: var(--accent); background: var(--accent-soft); }
 
 .nav-sandbox { margin-left: 8px; }
-
-/* Theme toggle */
-.nav-toggle {
-    position: relative;
-    display: inline-block;
-    width: 46px;
-    height: 26px;
-    cursor: pointer;
-    flex-shrink: 0;
-}
-.nav-toggle input { position: absolute; opacity: 0; width: 0; height: 0; }
-.nav-toggle .track {
-    position: absolute;
-    inset: 0;
-    background: var(--border);
-    border-radius: 999px;
-    transition: background 0.2s;
-}
-.nav-toggle .knob {
-    position: absolute;
-    top: 3px;
-    left: 3px;
-    width: 20px;
-    height: 20px;
-    background: #fff;
-    border-radius: 50%;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
-    transition: left 0.2s;
-}
-.nav-toggle input:checked ~ .track { background: #6FA79A; }
-.nav-toggle input:checked ~ .knob  { left: 23px; }
-.nav-toggle input:focus-visible ~ .track { outline: 3px solid var(--accent); outline-offset: 2px; }
 
 /* ---------------- Page layout ---------------- */
 .page {
