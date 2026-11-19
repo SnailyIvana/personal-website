@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ivana Lau — Computer Science student at Texas A&M University with a minor in Cybersecurity.">
+    <title>Ivana Lau | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style1.css" id="page-style">
+    <script>
+        // Apply the saved theme before the page paints (avoids a flash of the wrong style)
+        var saved = localStorage.getItem("page_stylesheet_name");
+        if (saved) {
+            document.getElementById('page-style').setAttribute("href", saved);
+        }
+    </script>
+    <script src="functions.js" defer></script>
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav class="navbar" aria-label="Main">
+        <div class="navbar-left">
+            <a href="index.html" class="brand" title="Home">
+                <span class="nav-avatar"><img src="images/web/avatar.jpg" alt=""></span>
+                <span class="brand-name">Ivana Lau</span>
+            </a>
+            <label class="nav-toggle" title="Switch style">
+                <input type="checkbox" id="style-toggle" aria-label="Switch page style">
+                <span class="track"></span>
+                <span class="knob"></span>
+            </label>
+        </div>
+        <div class="navbar-right">
+            <a href="portfolio.html" class="nav-link active" aria-current="page">Portfolio</a>
+            <a href="qualifications.html" class="nav-link">Qualifications</a>
+            <a href="activities.html" class="nav-link">Activities</a>
+            <a href="sandbox.html" class="nav-sandbox" title="Snail Dash (AI page)">
+                <span class="nav-avatar"><img src="images/web/snail-avatar.jpg" alt="Snail Dash"></span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="page">
+        <section class="page-intro">
+            <p class="eyebrow">Portfolio</p>
+            <h1>Projects</h1>
+            <p class="lead">
+                A selection of things I've built — from hackathon prototypes to internal tools used in production.
+            </p>
+        </section>
+
+        <section class="section project-grid">
+            <article class="card project-card">
+                <div class="project-media">
+                    <img src="images/SC.png" alt="Swift Connect login screen" width="1722" height="934" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <h3>Swift Connect</h3>
+                    <ul class="tags"><li>Hackathon</li><li>Authentication UI</li></ul>
+                    <p>
+                        A high-performance optimization engine designed to streamline flight operations and tactical
+                        decision-making by translating complex operational scenarios into actionable, real-time recommendations.
+                    </p>
+                    <ul>
+                        <li>Developed a multi-state login interface, handling authentication success and showing error feedback for invalid credentials.</li>
+                    </ul>
+                    <div class="btn-row">
+                        <a class="btn btn-sm" href="https://github.com/joshuawlee/TAMU_HACK_26.git">GitHub repo</a>
+                        <a class="btn btn-sm" href="https://devpost.com/software/swift-connect">Devpost</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card project-card">
+                <div class="project-media">
+                    <img src="images/FS.png" alt="Football scoreboard desktop app" width="2662" height="964" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <h3>Football Scoreboard</h3>
+                    <ul class="tags"><li>JavaFX</li><li>MVC</li><li>Unit testing</li></ul>
+                    <p>
+                        A real-time American football scoreboard desktop app built on a Model–View–Controller architecture,
+                        turning live scoring actions into an instantly updating game display with full undo and reset support.
+                    </p>
+                    <ul>
+                        <li>Isolated all game logic into a UI-independent model, wired to a SceneBuilder/FXML view with custom CSS.</li>
+                        <li>Added input validation and alert dialogs, and verified the model with unit tests covering error paths.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="card project-card">
+                <div class="project-media">
+                    <img src="images/IMG_8125.png" alt="Workspace Filter desktop application" width="1501" height="1103" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <h3>Workspace Filter</h3>
+                    <ul class="tags"><li>C#</li><li>WPF</li><li>.NET 8</li><li>Multithreading</li></ul>
+                    <p>
+                        An internal desktop application for searching through large numbers of files for testing and
+                        identifying user bugs.
+                    </p>
+                    <ul>
+                        <li>Migrated a legacy C#/WPF engineering tool to .NET 8 and rebuilt it to parse binary project files into searchable attributes.</li>
+                        <li>Used multithreaded background processing to show real-time match counts quickly, eliminating manual file inspection.</li>
+                        <li>Added multi-criteria filters on top of the existing ones based on company needs.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="card project-card">
+                <div class="project-media">
+                    <img src="images/IMG_3044.png" alt="Telemetry dashboard with charts" width="1298" height="946" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <h3>Telemetry Dashboard</h3>
+                    <ul class="tags"><li>ASP.NET Core 8</li><li>Azure App Insights</li><li>KQL</li><li>Docker</li></ul>
+                    <p>
+                        An internal telemetry dashboard that lets a company see and evaluate its product based on customer usage.
+                    </p>
+                    <ul>
+                        <li>Built the full-stack dashboard from the ground up as an ASP.NET Core 8 web app that turns Azure Application Insights telemetry (via KQL queries) into charts and metrics.</li>
+                        <li>Added 10+ telemetry event types to the production code to supply new metrics for the dashboard.</li>
+                        <li>Deployed the web app through a Docker / Azure DevOps CI/CD pipeline.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section class="section">
+            <div class="section-head">
+                <p class="eyebrow">Up next</p>
+                <h2>Future projects</h2>
+            </div>
+            <article class="card future-card">
+                <h3>Chinese Drama Website</h3>
+                <p>
+                    A website that compiles Chinese drama information in one place, showing both international and Chinese
+                    audience ratings and comments side by side so people don't have to search twice.
+                </p>
+                <p>
+                    I also want to add a mind-map graph that shows the connections between actor and actress pairings across
+                    productions. It's a passion project, but one I'd use myself — especially the mind map, since that's
+                    information I'm really interested in visualizing.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <!-- Contact -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h2>Connect with me</h2>
+                <p class="footer-blurb">I'm always happy to chat about software, security, or teaching.</p>
+            </div>
+            <ul class="contact-links">
+                <li><a class="btn btn-sm btn-primary" href="mailto:ivanalau@tamu.edu">ivanalau@tamu.edu</a></li>
+                <li><a class="btn btn-sm" href="https://www.linkedin.com/in/ivanalau/">LinkedIn</a></li>
+                <li><a class="btn btn-sm" href="https://github.com/SnailyIvana">GitHub</a></li>
+            </ul>
+        </div>
+        <p class="copyright">© 2026 Ivana Lau</p>
+    </footer>
+</body>
+</html>

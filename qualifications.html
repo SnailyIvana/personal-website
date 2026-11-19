@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ivana Lau — Computer Science student at Texas A&M University with a minor in Cybersecurity.">
+    <title>Ivana Lau | Qualifications</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style1.css" id="page-style">
+    <script>
+        // Apply the saved theme before the page paints (avoids a flash of the wrong style)
+        var saved = localStorage.getItem("page_stylesheet_name");
+        if (saved) {
+            document.getElementById('page-style').setAttribute("href", saved);
+        }
+    </script>
+    <script src="functions.js" defer></script>
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav class="navbar" aria-label="Main">
+        <div class="navbar-left">
+            <a href="index.html" class="brand" title="Home">
+                <span class="nav-avatar"><img src="images/web/avatar.jpg" alt=""></span>
+                <span class="brand-name">Ivana Lau</span>
+            </a>
+            <label class="nav-toggle" title="Switch style">
+                <input type="checkbox" id="style-toggle" aria-label="Switch page style">
+                <span class="track"></span>
+                <span class="knob"></span>
+            </label>
+        </div>
+        <div class="navbar-right">
+            <a href="portfolio.html" class="nav-link">Portfolio</a>
+            <a href="qualifications.html" class="nav-link active" aria-current="page">Qualifications</a>
+            <a href="activities.html" class="nav-link">Activities</a>
+            <a href="sandbox.html" class="nav-sandbox" title="Snail Dash (AI page)">
+                <span class="nav-avatar"><img src="images/web/snail-avatar.jpg" alt="Snail Dash"></span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="page">
+        <section class="page-intro">
+            <p class="eyebrow">Qualifications</p>
+            <h1>Education &amp; skills</h1>
+            <p class="lead">
+                As a Computer Science student, my achievements are backed by a 4.0 GPA and a place on the Dean's Honor Roll.
+                My software engineering internship taught me to work end to end independently and to ramp up quickly on
+                unfamiliar codebases and languages.
+            </p>
+            <p class="lead">
+                I'm especially interested in Cybersecurity because of how critical it is for people living under
+                oppressive authoritarian rule in the digital age, especially with the rise of AI.
+            </p>
+            <div class="btn-row">
+                <a class="btn btn-primary" href="https://drive.google.com/file/d/11KVm43ObDGnbCEFM2LWKy_4-BfM58svu/view">Open resume</a>
+                <a class="btn" href="https://www.linkedin.com/in/ivanalau/">LinkedIn</a>
+            </div>
+        </section>
+
+        <div class="qual-layout">
+            <div class="qual-cards">
+                <article class="card">
+                    <h2>Education</h2>
+                    <h3>Texas A&amp;M University</h3>
+                    <p class="meta">College Station, TX · August 2024 – May 2028</p>
+                    <p>Bachelor of Science in Computer Science, minor in Cybersecurity</p>
+                    <div class="stat-row">
+                        <span class="stat">GPA 4.00</span>
+                        <span class="stat">Dean's Honor Roll</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h2>Languages &amp; soft skills</h2>
+                    <h3 class="label">Spoken languages</h3>
+                    <ul class="chips">
+                        <li>English (native)</li>
+                        <li>Cantonese (fluent)</li>
+                        <li>Mandarin (fluent)</li>
+                        <li>Spanish (beginner)</li>
+                    </ul>
+                    <h3 class="label">Soft skills</h3>
+                    <ul class="chips">
+                        <li>Communication</li>
+                        <li>Collaboration</li>
+                        <li>Teamwork</li>
+                        <li>Mentorship</li>
+                        <li>Working independently</li>
+                        <li>Documentation</li>
+                        <li>Attention to detail</li>
+                    </ul>
+                </article>
+
+                <article class="card span-2">
+                    <h2>Technical skills</h2>
+                    <h3 class="label">Programming languages &amp; frameworks</h3>
+                    <ul class="chips">
+                        <li>Python</li>
+                        <li>C++</li>
+                        <li>C#</li>
+                        <li>Java</li>
+                        <li>Haskell</li>
+                        <li>KQL</li>
+                        <li>.NET 8</li>
+                        <li>ASP.NET Core</li>
+                        <li>WPF</li>
+                        <li>LaTeX</li>
+                    </ul>
+                    <h3 class="label">Tools &amp; platforms</h3>
+                    <ul class="chips">
+                        <li>Azure Application Insights</li>
+                        <li>Azure DevOps</li>
+                        <li>Azure Test Plans</li>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>VS Code</li>
+                        <li>Visual Studio</li>
+                        <li>Claude Code</li>
+                        <li>Google Workspace</li>
+                        <li>Canva</li>
+                    </ul>
+                </article>
+            </div>
+
+            <section class="card resume-card">
+                <h2>Resume</h2>
+                <iframe
+                    src="https://drive.google.com/file/d/11KVm43ObDGnbCEFM2LWKy_4-BfM58svu/preview"
+                    title="Ivana Lau's resume"
+                    loading="lazy"
+                    allow="autoplay"></iframe>
+            </section>
+        </div>
+    </main>
+
+    <!-- Contact -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h2>Connect with me</h2>
+                <p class="footer-blurb">I'm always happy to chat about software, security, or teaching.</p>
+            </div>
+            <ul class="contact-links">
+                <li><a class="btn btn-sm btn-primary" href="mailto:ivanalau@tamu.edu">ivanalau@tamu.edu</a></li>
+                <li><a class="btn btn-sm" href="https://www.linkedin.com/in/ivanalau/">LinkedIn</a></li>
+                <li><a class="btn btn-sm" href="https://github.com/SnailyIvana">GitHub</a></li>
+            </ul>
+        </div>
+        <p class="copyright">© 2026 Ivana Lau</p>
+    </footer>
+</body>
+</html>

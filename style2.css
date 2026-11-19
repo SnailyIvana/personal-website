@@ -1,0 +1,174 @@
+/* ==========================================================
+   STYLE 2 — "Sage": left sidebar navigation, mint + deep teal
+   Builds on the shared components in style1.css, then changes
+   the palette, typography and page layouts.
+   ========================================================== */
+
+@import url("style1.css");
+
+:root {
+    --bg: #F3F8F6;
+    --surface: #FFFFFF;
+    --surface-alt: #E6F1EC;
+    --border: #D3E4DD;
+    --text: #1C2B28;
+    --muted: #5A6E69;
+    --accent: #2F6F62;
+    --accent-hover: #22564B;
+    --accent-soft: #DCEEE7;
+
+    --radius: 12px;
+    --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    --sidebar-w: 250px;
+}
+
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.02em; }
+
+body { padding-left: var(--sidebar-w); }
+
+/* ---------------- Sidebar navigation ---------------- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--sidebar-w);
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 28px;
+    padding: 28px 20px 260px;
+    background: var(--surface);
+    border-bottom: 0;
+    border-right: 1px solid var(--border);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    overflow-y: auto;
+}
+
+.navbar-left {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+.brand { flex-direction: column; align-items: flex-start; gap: 14px; font-size: 1.2rem; }
+.brand .nav-avatar { width: 72px; height: 72px; }
+
+.navbar-right {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+}
+.nav-link {
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 1rem;
+}
+.nav-link.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+
+.nav-sandbox {
+    margin: 12px 0 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 500;
+}
+.nav-sandbox::after { content: "Snail Dash"; }
+.nav-sandbox:hover { background: var(--surface-alt); color: var(--text); }
+.nav-sandbox .nav-avatar { width: 34px; height: 34px; }
+
+/* ---------------- Contact pinned to sidebar ---------------- */
+.site-footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: var(--sidebar-w);
+    z-index: 21;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+}
+.footer-inner { display: block; padding: 20px; }
+.footer-inner h2 { font-size: 1rem; margin-bottom: 12px; }
+.footer-blurb, .copyright { display: none; }
+.contact-links { flex-direction: column; gap: 8px; }
+.contact-links .btn { width: 100%; justify-content: center; padding: 8px 12px; font-size: 0.88rem; }
+
+/* ---------------- Page layout ---------------- */
+.page { max-width: 1040px; padding: 56px 48px 96px; }
+.section { margin-top: 72px; }
+.card { box-shadow: none; }
+
+/* Home: photo on the left, text on the right */
+.hero { grid-template-columns: 0.8fr 1.2fr; gap: 48px; }
+.hero-photo { order: -1; justify-self: start; border-radius: 20px; aspect-ratio: 1 / 1; object-position: 50% 25%; }
+.hero h1 .highlight { font-style: normal; }
+
+.split { grid-template-columns: 1fr 1.2fr; }
+.split-photo { order: -1; }
+
+/* Portfolio: one wide card per project, image on the right */
+.project-grid { grid-template-columns: 1fr; gap: 20px; }
+.project-card { flex-direction: row-reverse; }
+.project-media { flex: 0 0 40%; aspect-ratio: auto; border-bottom: 0; border-left: 1px solid var(--border); }
+.project-card:hover { transform: none; border-color: var(--accent); box-shadow: none; }
+
+/* Qualifications: resume beside the cards */
+.qual-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+.qual-layout .resume-card { order: -1; position: sticky; top: 24px; }
+.qual-cards { grid-template-columns: 1fr; gap: 20px; }
+.resume-card iframe { height: 760px; }
+
+/* Activities: image first, two-up hobbies */
+.media-card { grid-template-columns: 1fr 1.4fr; }
+.media-card img { order: -1; }
+.hobby-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hobby { display: flex; align-items: center; }
+.hobby img { width: 42%; aspect-ratio: 1 / 1; flex-shrink: 0; }
+.hobby:hover { transform: none; border-color: var(--accent); box-shadow: none; }
+
+/* ---------------- Responsive ---------------- */
+@media (max-height: 760px) and (min-width: 901px) {
+    .navbar { padding-bottom: 28px; }
+    .site-footer { position: static; width: auto; border-right: 0; }
+    .footer-inner { display: flex; padding: 40px 48px; }
+    .contact-links { flex-direction: row; }
+    .contact-links .btn { width: auto; }
+}
+
+@media (max-width: 900px) {
+    body { padding-left: 0; }
+    .navbar {
+        position: static;
+        width: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px;
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+    }
+    .navbar-left { flex-direction: row; align-items: center; }
+    .brand { flex-direction: row; align-items: center; }
+    .brand .nav-avatar { width: 44px; height: 44px; }
+    .navbar-right { flex-direction: row; flex-wrap: wrap; width: 100%; }
+    .nav-sandbox { margin: 0; }
+    .nav-sandbox::after { content: none; }
+
+    .site-footer { position: static; width: auto; border-right: 0; }
+    .footer-inner { display: flex; padding: 40px 16px; }
+    .contact-links { flex-direction: row; }
+    .contact-links .btn { width: auto; }
+
+    .page { padding: 40px 16px 72px; }
+    .hero, .split, .media-card, .qual-layout { grid-template-columns: 1fr; }
+    .qual-layout .resume-card { position: static; order: 1; }
+    .project-card { flex-direction: column; }
+    .project-media { border-left: 0; border-bottom: 1px solid var(--border); aspect-ratio: 16 / 10; }
+    .hobby-grid { grid-template-columns: 1fr; }
+}
