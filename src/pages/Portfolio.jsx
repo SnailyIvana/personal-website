@@ -118,7 +118,7 @@ export default function Portfolio() {
       <section className="section">
         <div className="section-head">
           <p className="eyebrow">Up next</p>
-          <h2>Future projects</h2>
+          <h2>Current project</h2>
         </div>
         <article className="card future-card">
           <h3>Chinese Drama Website</h3>
@@ -127,10 +127,13 @@ export default function Portfolio() {
             Chinese audience ratings and comments side by side so people don't have to search twice.
           </p>
           <p>
-            I also want to add a mind-map graph that shows the connections between actor and actress pairings
+            I want to add a mind-map graph that shows the connections between actor and actress pairings
             across productions. It's a passion project, but one I'd use myself — especially the mind map, since
             that's information I'm really interested in visualizing.
           </p>
+          <div className="btn-row">
+            <a className="btn btn-sm" href="https://github.com/SnailyIvana/cdrama-website">GitHub repo</a>
+          </div>
         </article>
       </section>
     </main>
