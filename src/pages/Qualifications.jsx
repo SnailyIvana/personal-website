@@ -3,8 +3,8 @@ const RESUME_EMBED = 'https://drive.google.com/file/d/11KVm43ObDGnbCEFM2LWKy_4-B
 
 const SPOKEN_LANGUAGES = ['English (native)', 'Cantonese (fluent)', 'Mandarin (fluent)', 'Spanish (beginner)'];
 const SOFT_SKILLS = ['Communication', 'Collaboration', 'Teamwork', 'Mentorship', 'Working independently', 'Documentation', 'Attention to detail'];
-const PROGRAMMING = ['Python', 'C++', 'C#', 'Java', 'Haskell', 'KQL', '.NET 8', 'ASP.NET Core', 'WPF', 'LaTeX'];
-const TOOLS = ['Azure Application Insights', 'Azure DevOps', 'Azure Test Plans', 'Git', 'GitHub', 'VS Code', 'Visual Studio', 'Claude Code', 'Google Workspace', 'Canva'];
+const PROGRAMMING = ['Python', 'C++', 'C#', 'Java', 'Haskell', 'KQL', '.NET 8', 'ASP.NET Core', 'WPF', 'LaTeX', 'SQL', 'HTML', 'CSS', 'React', 'JavaScript', 'Node.js', 'Express'];
+const TOOLS = ['Azure Application Insights', 'Azure DevOps', 'Azure Test Plans', 'Git', 'GitHub', 'VS Code', 'Visual Studio', 'Claude Code', 'Google Workspace', 'Canva', 'CI/CD', 'Docker', 'PostgreSQL', 'JDBC', 'Jira'];
 
 function SkillGroup({ label, items }) {
   return (

@@ -1,6 +1,7 @@
 # Ivana's Personal Website
 
-Portfolio site for Ivana Lau, built with **React** and **Vite**.
+Portfolio site for Ivana Lau, built with **React** and **Vite**.  
+Link: https://snailyivana.github.io/personal-website
 
 ## Run it locally
 

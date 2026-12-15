@@ -1,29 +1,19 @@
 const PROJECTS = [
   {
-    title: 'Swift Connect',
-    image: 'images/SC.png',
-    imageAlt: 'Swift Connect login screen',
-    tags: ['Hackathon', 'Authentication UI'],
+    title: 'Taelung Tea',
+    image: 'images/taelung-tea.jpg',
+    imageAlt: 'Taelung Tea customer kiosk menu with search, translate, and high-contrast controls',
+    tags: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Jira'],
     description:
-      'A high-performance optimization engine designed to streamline flight operations and tactical decision-making by translating complex operational scenarios into actionable, real-time recommendations.',
+      'A full-stack, web-based point-of-sale system for a bubble tea shop, built for Foundations of Software Engineering. Its kiosk, cashier, and manager views share one cloud PostgreSQL database.',
     bullets: [
-      'Developed a multi-state login interface, handling authentication success and showing error feedback for invalid credentials.',
+      'Led a 4-person team as project manager across 3 sprints: planned sprints, ran meetings, tracked user stories, and turned user feedback into new user stories.',
+      "Built the kiosk's search, cart, and checkout flow to WCAG 2.1, with a high-contrast mode and Google Translate.",
+      'Extended the Express order API to check each order against recipe-level inventory inside a database transaction.',
     ],
     links: [
-      { label: 'GitHub repo', href: 'https://github.com/joshuawlee/TAMU_HACK_26.git' },
-      { label: 'Devpost', href: 'https://devpost.com/software/swift-connect' },
-    ],
-  },
-  {
-    title: 'Football Scoreboard',
-    image: 'images/FS.png',
-    imageAlt: 'Football scoreboard desktop app',
-    tags: ['JavaFX', 'MVC', 'Unit testing'],
-    description:
-      'A real-time American football scoreboard desktop app built on a Model–View–Controller architecture, turning live scoring actions into an instantly updating game display with full undo and reset support.',
-    bullets: [
-      'Isolated all game logic into a UI-independent model, wired to a SceneBuilder/FXML view with custom CSS.',
-      'Added input validation and alert dialogs, and verified the model with unit tests covering error paths.',
+      { label: 'GitHub repo', href: 'https://github.com/CSCE-331-Fall-2026-901-912/Project3-Squad-63' },
+      { label: 'Live site', href: 'https://project3-squad-63.onrender.com' },
     ],
   },
   {
@@ -50,6 +40,33 @@ const PROJECTS = [
       'Built the full-stack dashboard from the ground up as an ASP.NET Core 8 web app that turns Azure Application Insights telemetry (via KQL queries) into charts and metrics.',
       'Added 10+ telemetry event types to the production code to supply new metrics for the dashboard.',
       'Deployed the web app through a Docker / Azure DevOps CI/CD pipeline.',
+    ],
+  },
+  {
+    title: 'Swift Connect',
+    image: 'images/SC.png',
+    imageAlt: 'Swift Connect login screen',
+    tags: ['Hackathon', 'Authentication UI'],
+    description:
+      'A high-performance optimization engine designed to streamline flight operations and tactical decision-making by translating complex operational scenarios into actionable, real-time recommendations.',
+    bullets: [
+      'Developed a multi-state login interface, handling authentication success and showing error feedback for invalid credentials.',
+    ],
+    links: [
+      { label: 'GitHub repo', href: 'https://github.com/joshuawlee/TAMU_HACK_26.git' },
+      { label: 'Devpost', href: 'https://devpost.com/software/swift-connect' },
+    ],
+  },
+  {
+    title: 'Football Scoreboard',
+    image: 'images/FS.png',
+    imageAlt: 'Football scoreboard desktop app',
+    tags: ['JavaFX', 'MVC', 'Unit testing'],
+    description:
+      'A real-time American football scoreboard desktop app built on a Model–View–Controller architecture, turning live scoring actions into an instantly updating game display with full undo and reset support.',
+    bullets: [
+      'Isolated all game logic into a UI-independent model, wired to a SceneBuilder/FXML view with custom CSS.',
+      'Added input validation and alert dialogs, and verified the model with unit tests covering error paths.',
     ],
   },
 ];
