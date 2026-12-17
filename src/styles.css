@@ -382,6 +382,35 @@ a:hover > .nav-avatar,
 .hobby img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .hobby figcaption { padding: 16px 18px 20px; font-weight: 600; font-size: 0.98rem; }
 
+/* ---------------- 404 page ---------------- */
+.not-found {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.not-found .lead { margin-left: auto; margin-right: auto; }
+.not-found .btn-row { justify-content: center; }
+.not-found-snail {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 28px;
+    border: 4px solid var(--surface);
+    box-shadow: 0 0 0 1px var(--border), var(--shadow);
+}
+.not-found code {
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: var(--surface-alt);
+    color: var(--text);
+    font-size: 0.9em;
+    word-break: break-all;
+}
+
 /* ---------------- Footer / contact ---------------- */
 .site-footer {
     border-top: 1px solid var(--border);

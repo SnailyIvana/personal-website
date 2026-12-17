@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivana Lau | Page not found</title>
+    <script>
+        // GitHub Pages shows this file for any URL that doesn't exist (e.g. /personal-website/resume).
+        // Send the visitor to the React app's own 404 page, keeping the path they tried.
+        var parts = location.pathname.split('/');
+        var base = '/' + parts[1] + '/';          // e.g. "/personal-website/"
+        var tried = '/' + parts.slice(2).join('/'); // e.g. "/resume"
+        location.replace(base + '#' + tried);
+    </script>
+</head>
+<body style="font-family: system-ui, sans-serif; text-align: center; padding: 64px 16px; background: #FBF7F2; color: #2A2623;">
+    <p>Page not found. <a href="https://snailyivana.github.io/personal-website/" style="color: #B4583A;">Go to the home page</a>.</p>
+</body>
+</html>

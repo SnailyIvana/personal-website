@@ -7,6 +7,7 @@ import Portfolio from './pages/Portfolio.jsx';
 import Qualifications from './pages/Qualifications.jsx';
 import Activities from './pages/Activities.jsx';
 import SnailDash from './pages/SnailDash.jsx';
+import NotFound from './pages/NotFound.jsx';
 
 const TITLES = {
   '/': 'Home',
@@ -21,7 +22,7 @@ export default function App() {
 
   // Update the tab title and jump to the top whenever the page changes
   useEffect(() => {
-    document.title = `Ivana Lau | ${TITLES[pathname] ?? 'Home'}`;
+    document.title = `Ivana Lau | ${TITLES[pathname] ?? 'Page not found'}`;
     window.scrollTo(0, 0);
   }, [pathname]);
 
@@ -36,7 +37,7 @@ export default function App() {
         <Route path="/qualifications" element={<Qualifications />} />
         <Route path="/activities" element={<Activities />} />
         <Route path="/sandbox" element={<SnailDash />} />
-        <Route path="*" element={<Home />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
       {!isSandbox && <Footer />}
     </>
