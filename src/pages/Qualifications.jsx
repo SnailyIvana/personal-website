@@ -1,5 +1,4 @@
-const RESUME_VIEW = 'https://drive.google.com/file/d/11KVm43ObDGnbCEFM2LWKy_4-BfM58svu/view';
-const RESUME_EMBED = 'https://drive.google.com/file/d/11KVm43ObDGnbCEFM2LWKy_4-BfM58svu/preview';
+const RESUME_VIEW = 'https://drive.google.com/file/d/11ei-zMBScTxpUcR5v8T6BZlOd8222I86/view?usp=sharing';
 
 const SPOKEN_LANGUAGES = ['English (native)', 'Cantonese (fluent)', 'Mandarin (fluent)', 'Spanish (beginner)'];
 const SOFT_SKILLS = ['Communication', 'Collaboration', 'Teamwork', 'Mentorship', 'Working independently', 'Documentation', 'Attention to detail'];
@@ -63,11 +62,6 @@ export default function Qualifications() {
             <SkillGroup label="Tools & platforms" items={TOOLS} />
           </article>
         </div>
-
-        <section className="card resume-card">
-          <h2>Resume</h2>
-          <iframe src={RESUME_EMBED} title="Ivana Lau's resume" loading="lazy" allow="autoplay" />
-        </section>
       </div>
     </main>
   );

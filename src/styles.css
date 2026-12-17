@@ -221,37 +221,6 @@ a:hover > .nav-avatar,
     box-shadow: var(--shadow-hover);
 }
 
-.split {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 40px;
-    align-items: center;
-}
-.split .card p:last-child { margin-bottom: 0; }
-.split-photo {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.highlights {
-    list-style: none;
-    padding: 0;
-    margin: 24px 0 0;
-    display: grid;
-    gap: 14px;
-}
-.highlights li {
-    padding: 14px 18px;
-    border-radius: var(--radius-sm);
-    background: var(--surface-alt);
-    font-size: 0.95rem;
-}
-.highlights strong { display: block; color: var(--text); }
-.highlights span { color: var(--muted); }
-
 /* ---------------- Portfolio page ---------------- */
 .project-grid {
     display: grid;
@@ -446,7 +415,7 @@ a:hover > .nav-avatar,
 
 /* ---------------- Responsive ---------------- */
 @media (max-width: 900px) {
-    .hero, .split, .media-card { grid-template-columns: 1fr; }
+    .hero, .media-card { grid-template-columns: 1fr; }
     .hero-photo { justify-self: start; max-width: 340px; order: -1; }
     .project-grid, .qual-cards { grid-template-columns: 1fr; }
     .hobby-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
